@@ -41,20 +41,22 @@ Message types are defined in [Message.cs](https://github.com/hexafluoride/Bifros
 ### Authentication request message
 |Tag|Contents|
 |---|---|
-|`ecdh_public_key`|The ECDH public key used for key exchange.|
-|`ecdh_signature`|The ECDH public key signed by the party's RSA keypair for authentication.|
+|`ecdh_public_key`|The ECDH public key used for key exchange. The last 8 bytes have the same value as `timestamp`.|
+|`ecdh_signature`|`ecdh_public_key` signed by the party's RSA keypair for authentication.|
 |`rsa_public_key`|The RSA public key provided for authentication.|
 |`rsa_signature`|The RSA signature provided for authentication.|
+|`timestamp`|Unix epoch in milliseconds.|
 
 ### Authentication response message
 |Tag|Contents|
 |---|---|
-|`ecdh_public_key`|The ECDH public key used for key exchange.|
-|`ecdh_signature`|The ECDH public key signed by the party's RSA keypair for authentication.|
+|`ecdh_public_key`|The ECDH public key used for key exchange. The last 8 bytes have the same value as `timestamp`.|
+|`ecdh_signature`|`ecdh_public_key` signed by the party's RSA keypair for authentication.|
 |`rsa_public_key`|The RSA public key provided for authentication.|
 |`rsa_signature`|The RSA signature provided for authentication.|
-|`shared_salt`|A shared salt value, currently set to 0. Unused.|
+|`shared_salt`|A shared salt value used for HKDF.|
 |`shared_salt_signature`|The shared salt signed by the party's RSA keypair for authentication.|
+|`timestamp`|Unix epoch in milliseconds.|
 
 ### Data message
 |Tag|Contents|
