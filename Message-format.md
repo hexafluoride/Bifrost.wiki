@@ -60,3 +60,4 @@ Message types are defined in [Message.cs](https://github.com/hexafluoride/Bifros
 |Tag|Contents|
 |---|---|
 |`data`|The data payload.|
+|`checksum`|MD5 hash of the data field, used for integrity checks.|
