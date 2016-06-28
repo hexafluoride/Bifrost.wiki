@@ -45,7 +45,7 @@ Message types are defined in [Message.cs](https://github.com/hexafluoride/Bifros
 |`ecdh_signature`|`ecdh_public_key` signed by the party's RSA keypair for authentication.|
 |`rsa_public_key`|The RSA public key provided for authentication.|
 |`rsa_signature`|The RSA signature provided for authentication.|
-|`timestamp`|Unix epoch in milliseconds.|
+|`timestamp`|Milliseconds since Unix epoch.|
 
 ### Authentication response message
 |Tag|Contents|
@@ -56,7 +56,7 @@ Message types are defined in [Message.cs](https://github.com/hexafluoride/Bifros
 |`rsa_signature`|The RSA signature provided for authentication.|
 |`shared_salt`|A shared salt value used for HKDF.|
 |`shared_salt_signature`|The shared salt signed by the party's RSA keypair for authentication.|
-|`timestamp`|Unix epoch in milliseconds.|
+|`timestamp`|Milliseconds since Unix epoch.|
 
 ### Data message
 |Tag|Contents|
