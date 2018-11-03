@@ -21,3 +21,5 @@ Your application can configure which cipher suites are allowed in a multitude of
 * A `List<CipherSuiteIdentifier>` passed to PerformHandshake
 * The AllowedSuites field of an EncryptedLink
 * The list of sane suites specified above (fallback)
+
+The specified list must be ordered from the most wanted cipher suite to the least wanted.
